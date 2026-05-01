@@ -1,0 +1,15 @@
+JAVA
+ ->A versatile and widely-used programming language
+Python
+ ->A popular and beginner-friendly programming language
+Web Development
+ ->The process of creating and maintaining websites and web applications
+Artificial Intelligence
+ ->The field of computer science that aims to create intelligent machines
+Machine Learning
+ ->A subset of artificial intelligence that focuses on the development of algorithms and models
+1
+2
+3
+4
+5

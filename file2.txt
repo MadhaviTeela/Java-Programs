@@ -1,0 +1,5 @@
+ ->A versatile and widely-used programming language
+ ->A popular and beginner-friendly programming language
+ ->The process of creating and maintaining websites and web applications
+ ->The field of computer science that aims to create intelligent machines
+ ->A subset of artificial intelligence that focuses on the development of algorithms and models
